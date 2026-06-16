@@ -1,0 +1,6 @@
+{
+  "name": "Arrow Flow",
+  "description": "An original, high-fidelity procedural arrow-based redirection puzzle game for Android built with Jetpack Compose.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
